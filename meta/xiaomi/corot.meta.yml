@@ -7,5 +7,12 @@ versions:
     description: "REQUIRED preloader from June 2023. Files extracted from AMT Tool."
     files:
       da: MT6985.bin
+  - id: 1
+    name: "Carbonara Exploit + Auth file"
+    description: "REQUIRED preloader from June 2023. Files extracted from AMT Tool."
+    files:
+      da: MT6985.bin
+      auth: auth_sv5.auth
     checksums:
       da: 39a3be7062270be07ae24f5bee7f93d43181bb5ab8181e2308e0e31dae27aab2
+      auth: a9554c80c2e756c5a6a444c8d276a887da8c85e4a34c0d89fbe75fab38dd03f4
