@@ -1,0 +1,11 @@
+vendor: Xiaomi
+model: "13T Pro / Redmi K60 Ultra / Redmi K60 Extreme Edition"
+codename: corot
+versions:
+  - id: 0
+    name: "Carbonara Exploit"
+    description: "REQUIRED preloader from June 2023. Files extracted from AMT Tool."
+    files:
+      da: MT6985.bin
+    checksums:
+      da: 39a3be7062270be07ae24f5bee7f93d43181bb5ab8181e2308e0e31dae27aab2
