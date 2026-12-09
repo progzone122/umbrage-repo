@@ -4,7 +4,7 @@ codename: corot
 
 versions:
   - id: 0
-    default: true
+    default: false
     name: "Carbonara Exploit"
     description: "REQUIRED preloader from June 2023. Files extracted from AMT Tool."
     files:
