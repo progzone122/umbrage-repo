@@ -5,7 +5,7 @@ versions:
   - id: 0
     default: true
     name: "BROM Exploit (No Auth)"
-    description: "Tested on Redmi 9A (dandelion) running MIUI 12.0.22 using the V12.0.15.0.QCDMIXM preloader. Unlocks bootloader and flashes via BROM exploit without an Auth file. Requires BROM mode; may not work on newer updates with patched BROM security."
+    description: "Requires BROM mode; may not work on newer updates with patched BROM security."
     files:
       da: DA_6765_6785_6768_6873_6885_6853.bin
       preloader: preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin
