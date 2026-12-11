@@ -4,7 +4,7 @@ codename: dandelion
 versions:
   - id: 0
     default: true
-    name: BROM Exploit (No Auth)
+    name: Carbonara Exploit (No Auth)
     description: Requires BROM mode; may not work on newer updates with patched BROM security.
     files:
       da: DA_6765_6785_6768_6873_6885_6853.bin
