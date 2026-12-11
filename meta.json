@@ -28,6 +28,7 @@
     ],
     "Xiaomi": [
       "corot",
+      "dandelion",
       "lancelot",
       "merlin",
       "selene"
@@ -400,6 +401,31 @@
               "name": "auth_sv5.auth",
               "path": "files/auth_sv5.auth",
               "sha256": "a9554c80c2e756c5a6a444c8d276a887da8c85e4a34c0d89fbe75fab38dd03f4"
+            }
+          }
+        }
+      ]
+    },
+    "dandelion": {
+      "vendor": "Xiaomi",
+      "model": "Redmi 9A",
+      "name": "Xiaomi Redmi 9A",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara Exploit (No Auth)",
+          "description": "Requires BROM mode. May not work on newer updates with new preloader.",
+          "files": {
+            "da": {
+              "name": "DA_6765_6785_6768_6873_6885_6853.bin",
+              "path": "files/DA_6765_6785_6768_6873_6885_6853.bin",
+              "sha256": "7404e6f1930b09f19a8afce94d7226dc9d13e392249fc68848ab56d3afd30ca9"
+            },
+            "preloader": {
+              "name": "preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin",
+              "path": "files/preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin",
+              "sha256": "b85b6b20699be38b703bbf071832fb87d16150b1ad1261c29b5ce6fbc416a664"
             }
           }
         }
