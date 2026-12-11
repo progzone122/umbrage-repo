@@ -1,0 +1,14 @@
+vendor: Xiaomi
+model: Redmi 9A
+codename: dandelion
+versions:
+  - id: 0
+    default: true
+    name: Carbonara Exploit (No Auth)
+    description: Requires BROM mode. May not work on newer updates with new preloader.
+    files:
+      da: DA_6765_6785_6768_6873_6885_6853.bin
+      preloader: preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin
+    checksums:
+      da: 7404e6f1930b09f19a8afce94d7226dc9d13e392249fc68848ab56d3afd30ca9
+      preloader: b85b6b20699be38b703bbf071832fb87d16150b1ad1261c29b5ce6fbc416a664
