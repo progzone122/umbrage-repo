@@ -285,7 +285,7 @@
           "id": 0,
           "default": true,
           "name": "Carbonara Exploit",
-          "description": "Vulnerable to the Carbonara exploit. Everything works except for switching slots.",
+          "description": "Everything works except for switching slots. Requires A13 or A14 (except for some of the very latest versions).",
           "files": {
             "da": {
               "name": "DA_BR_MT6877.bin",
