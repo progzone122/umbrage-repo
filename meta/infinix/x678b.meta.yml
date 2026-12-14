@@ -1,0 +1,12 @@
+vendor: Infinix
+model: "Note 30 Pro"
+codename: x678b
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: DA_BR.bin
+    checksums:
+      da: fa23c550ba53ce59fbe1f308065586da5170f1044ae919bb9b3a3fbde63c8a83
