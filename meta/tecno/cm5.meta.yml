@@ -1,0 +1,12 @@
+vendor: Tecno
+model: "Camon 40 4G"
+codename: cm5
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: DA_BR_X6871.bin
+    checksums:
+      da: 2a2e3b93ca83406f7b9745ccff8034728f5f3e82c47fdb5e4a115853a8a9b2f9
