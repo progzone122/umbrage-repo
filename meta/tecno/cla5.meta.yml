@@ -3,7 +3,6 @@ model: "Camon 30S"
 codename: cla5
 versions:
   - id: 0
-    default: true
     name: "Carbonara Exploit"
     description: "Vulnerable to the Carbonara exploit"
     files:
@@ -15,5 +14,7 @@ versions:
     description: "For a while, it was used with paid tools. Proper functionality is not guaranteed."
     files:
       da: MT6789_3.bin
+      auth: tecno.auth
     checksums:
       da: e76cae22c56723711e125c2176390035139b4c4b4225d2b1a9e7400b36466cc0
+      auth: 29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a
