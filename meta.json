@@ -9,6 +9,7 @@
     ],
     "Motorola": [
       "fogorow",
+      "lagos",
       "lamuc",
       "penangf"
     ],
@@ -191,6 +192,26 @@
               "name": "DA_fogorow.bin",
               "path": "files/DA_fogorow.bin",
               "sha256": "e74dfe815aa1611895fd77850ba4ea0456fe4cd2b568940136fecdc1f0c8ae4e"
+            }
+          }
+        }
+      ]
+    },
+    "lagos": {
+      "vendor": "Motorola",
+      "model": "G06 / G06 Power",
+      "name": "Motorola G06 / G06 Power",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara exploit",
+          "description": "Vulnerable to Carbonara exploit.",
+          "files": {
+            "da": {
+              "name": "lagos.bin",
+              "path": "files/lagos.bin",
+              "sha256": "e564554d2188d8b4b74cbb6e8ad6d5602ab51915f7b0d819ae28b9f846144a93"
             }
           }
         }
