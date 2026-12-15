@@ -488,7 +488,6 @@
       "versions": [
         {
           "id": 0,
-          "default": true,
           "name": "Carbonara Exploit",
           "description": "Vulnerable to the Carbonara exploit",
           "files": {
@@ -508,6 +507,11 @@
               "name": "MT6789_3.bin",
               "path": "files/MT6789_3.bin",
               "sha256": "e76cae22c56723711e125c2176390035139b4c4b4225d2b1a9e7400b36466cc0"
+            },
+            "auth": {
+              "name": "tecno.auth",
+              "path": "files/tecno.auth",
+              "sha256": "29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a"
             }
           }
         }
