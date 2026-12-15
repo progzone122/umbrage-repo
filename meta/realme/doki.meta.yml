@@ -4,6 +4,16 @@ codename: doki
 
 versions:
   - id: 0
+    default: true
+    name: Carbonara Exploit + Pacthed DA
+    description: Vulnerable to Carbonara exploit. DA has been patched to enable all EXT features.
+    files:
+      da: MT6789_REALME.bin
+      auth: REALME_MT6789.auth
+    checksums:
+      da: 36d20a7fa6d2b76f171daea23804a2ee9d6f798285a9b123ad0c2f92286a58a0
+      auth: e88f3f8cfa1dc79e0765d809dc186414c2ffb502f224bc4e76f1a0dd5ec66397
+  - id: 1
     default: false
     name: Carbonara Exploit
     description: Vulnerable to the Carbonara exploit. Not all partitions are displayed without manual mode.
