@@ -11,6 +11,7 @@
       "fogorow",
       "lagos",
       "lamuc",
+      "lamulg",
       "penangf"
     ],
     "Nothing": [
@@ -245,6 +246,26 @@
               "name": "DA_A15_lamu_v1.bin",
               "path": "files/DA_A15_lamu_v1.bin",
               "sha256": "9c1d1c881551d3d08cdf4aa14b74eaf209fbe81307f0b42b6086f46e995a6e8e"
+            }
+          }
+        }
+      ]
+    },
+    "lamulg": {
+      "vendor": "Motorola",
+      "model": "E15",
+      "name": "Motorola E15",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara exploit",
+          "description": "Vulnerable to Carbonara exploit.",
+          "files": {
+            "da": {
+              "name": "lamulg.bin",
+              "path": "files/lamulg.bin",
+              "sha256": "0a79330a39946e9101efd919ac81c00856ded34de65b247b4288106ed81b7fdc"
             }
           }
         }
