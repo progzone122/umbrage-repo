@@ -8,7 +8,7 @@ versions:
     name: Carbonara Exploit + Pacthed DA
     description: Vulnerable to Carbonara exploit. DA has been patched to enable all EXT features.
     files:
-      da: MT6789_REALME.bin
+      da: MT6789_REALME_patched7.bin
       auth: REALME_MT6789.auth
     checksums:
       da: 36d20a7fa6d2b76f171daea23804a2ee9d6f798285a9b123ad0c2f92286a58a0
