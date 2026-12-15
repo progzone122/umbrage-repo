@@ -1,0 +1,12 @@
+vendor: Motorola
+model: E15
+codename: lamulg
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara exploit"
+    description: "Vulnerable to Carbonara exploit."
+    files:
+      da: lamulg.bin
+    checksums:
+      da: 0a79330a39946e9101efd919ac81c00856ded34de65b247b4288106ed81b7fdc
