@@ -10,3 +10,10 @@ versions:
       da: DA_BR_X6871.bin
     checksums:
       da: 2a2e3b93ca83406f7b9745ccff8034728f5f3e82c47fdb5e4a115853a8a9b2f9
+  - id: 1
+    name: "Alternative DA"
+    description: "For a while, it was used with paid tools. Proper functionality is not guaranteed."
+    files:
+      da: MT6789_3.bin
+    checksums:
+      da: e76cae22c56723711e125c2176390035139b4c4b4225d2b1a9e7400b36466cc0
