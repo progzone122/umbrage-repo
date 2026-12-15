@@ -1,0 +1,12 @@
+vendor: Motorola
+model: "G06 / G06 Power"
+codename: lagos
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara exploit"
+    description: "Vulnerable to Carbonara exploit."
+    files:
+      da: lagos.bin
+    checksums:
+      da: e564554d2188d8b4b74cbb6e8ad6d5602ab51915f7b0d819ae28b9f846144a93
