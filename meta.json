@@ -32,6 +32,7 @@
       "ad9",
       "cla5",
       "cm5",
+      "kj7",
       "lg7n",
       "lg8n"
     ],
@@ -680,6 +681,26 @@
               "name": "tecno.auth",
               "path": "files/tecno.auth",
               "sha256": "29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a"
+            }
+          }
+        }
+      ]
+    },
+    "kj7": {
+      "vendor": "Tecno",
+      "model": "Spark 20 Pro Plus",
+      "name": "Tecno Spark 20 Pro Plus",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Transsion DA (2025-11-25)",
+          "description": "Partitions may not be displayed. Use Advanced Read/Write or scatter file.",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6789_transsion.bin",
+              "path": "files/DA_BR_MT6789_transsion.bin",
+              "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
             }
           }
         }
