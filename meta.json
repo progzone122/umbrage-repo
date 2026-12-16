@@ -27,6 +27,7 @@
     ],
     "Tecno": [
       "KL7",
+      "ad8",
       "cla5",
       "cm5",
       "lg7n",
@@ -476,6 +477,47 @@
               "name": "preloader_kl7_h8916.bin",
               "path": "files/preloader_kl7_h8916.bin",
               "sha256": "b4bc01fb72489f99bb498f73aae96f166ed7fb9b208b78ede1aaa43002a436f9"
+            }
+          }
+        }
+      ]
+    },
+    "ad8": {
+      "vendor": "Tecno",
+      "model": "Phantom X2",
+      "name": "Tecno Phantom X2",
+      "versions": [
+        {
+          "id": 0,
+          "name": "Old Security",
+          "description": "Vulnerable to the Carbonara exploit",
+          "files": {
+            "da": {
+              "name": "MT6983_0.bin",
+              "path": "files/MT6983_0.bin",
+              "sha256": "cabb2c019186ab955a186e76a143b45b4abdb22cca0a4fa3f6b9a8f9ed37e6dc"
+            },
+            "auth": {
+              "name": "tecno.auth",
+              "path": "files/tecno.auth",
+              "sha256": "29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a"
+            }
+          }
+        },
+        {
+          "id": 1,
+          "name": "New security",
+          "description": "Vulnerable to the Carbonara exploit. Used in newer firmware versions.",
+          "files": {
+            "da": {
+              "name": "MT6983_2.bin",
+              "path": "files/MT6983_2.bin",
+              "sha256": "b4b8bcb9c0ea4d28ae393acf64930497505bf40d5a62b1b5c6fa6c495f7c6f97"
+            },
+            "auth": {
+              "name": "tecno.auth",
+              "path": "files/tecno.auth",
+              "sha256": "29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a"
             }
           }
         }
