@@ -83,13 +83,31 @@
         {
           "id": 2,
           "default": false,
-          "name": "Bypass New Security",
+          "name": "Bypass New Security (SLA v1.0)",
           "description": "Use this if Carbonara with Bypass Old Security didn't work",
           "files": {
             "da": {
               "name": "MT6789_2.bin",
               "path": "files/MT6789_2.bin",
               "sha256": "514c8bb225746d2ffd9c812323ea87c5adea7898a9764df074c0f891546d884a"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "default": false,
+          "name": "Bypass New Security (SLA v3.0)",
+          "description": "Use this if Bypass New Security (SLA v1.0) didn't work",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6789_transsion.bin",
+              "path": "files/DA_BR_MT6789_transsion.bin",
+              "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
             },
             "auth": {
               "name": "v5_auth",
