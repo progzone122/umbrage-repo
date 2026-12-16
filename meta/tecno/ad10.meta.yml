@@ -1,0 +1,13 @@
+vendor: Tecno
+model: "Phantom V Fold"
+codename: ad10
+versions:
+  - id: 0
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: MT6983_2.bin
+      auth: tecno.auth
+    checksums:
+      da: b4b8bcb9c0ea4d28ae393acf64930497505bf40d5a62b1b5c6fa6c495f7c6f97
+      auth: 29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a
