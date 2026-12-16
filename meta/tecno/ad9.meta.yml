@@ -1,0 +1,22 @@
+vendor: Tecno
+model: "Phantom X2 Pro"
+codename: ad9
+versions:
+  - id: 0
+    name: "Old Security"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: MT6983_0.bin
+      auth: tecno.auth
+    checksums:
+      da: cabb2c019186ab955a186e76a143b45b4abdb22cca0a4fa3f6b9a8f9ed37e6dc
+      auth: 29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a
+  - id: 1
+    name: "New security"
+    description: "Vulnerable to the Carbonara exploit. Used in newer firmware versions."
+    files:
+      da: MT6983_2.bin
+      auth: tecno.auth
+    checksums:
+      da: b4b8bcb9c0ea4d28ae393acf64930497505bf40d5a62b1b5c6fa6c495f7c6f97
+      auth: 29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a
