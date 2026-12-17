@@ -3,6 +3,7 @@ model: "Camon 20 Pro 5G"
 codename: c8kn
 versions:
   - id: 1
+    default: true
     name: "Limited DA"
     description: "Device connects successfully, but functionality DA is limited"
     files:
