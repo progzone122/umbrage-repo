@@ -623,8 +623,8 @@
         {
           "id": 1,
           "default": true,
-          "name": "Limited DA",
-          "description": "Device connects successfully, but functionality DA is limited",
+          "name": "Full Access",
+          "description": "Provides full access to flashing",
           "files": {
             "da": {
               "name": "MT6893_0.bin",
