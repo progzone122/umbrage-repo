@@ -657,6 +657,24 @@
       "versions": [
         {
           "id": 0,
+          "default": true,
+          "name": "Bypass New Security (SLA v3.0)",
+          "description": "Full access. HeapBait exploit.",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6789_transsion.bin",
+              "path": "files/DA_BR_MT6789_transsion.bin",
+              "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        },
+        {
+          "id": 1,
           "name": "Carbonara Exploit",
           "description": "Vulnerable to the Carbonara exploit",
           "files": {
@@ -668,7 +686,7 @@
           }
         },
         {
-          "id": 1,
+          "id": 2,
           "name": "Alternative DA",
           "description": "For a while, it was used with paid tools. Proper functionality is not guaranteed.",
           "files": {
