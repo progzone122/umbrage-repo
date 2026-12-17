@@ -3,13 +3,23 @@ model: "Camon 40 4G"
 codename: cm5
 versions:
   - id: 0
+    default: true
+    name: Bypass New Security (SLA v3.0)
+    description: Full access. HeapBait exploit.
+    files:
+      da: DA_BR_MT6789_transsion.bin
+      auth: v5_auth
+    checksums:
+      da: 9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927
+      auth: 77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32
+  - id: 1
     name: "Carbonara Exploit"
     description: "Vulnerable to the Carbonara exploit"
     files:
       da: DA_BR_X6871.bin
     checksums:
       da: 2a2e3b93ca83406f7b9745ccff8034728f5f3e82c47fdb5e4a115853a8a9b2f9
-  - id: 1
+  - id: 2
     name: "Alternative DA"
     description: "For a while, it was used with paid tools. Proper functionality is not guaranteed."
     files:
