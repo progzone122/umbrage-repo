@@ -30,6 +30,7 @@
       "ad10",
       "ad8",
       "ad9",
+      "c8kn",
       "cla5",
       "cm5",
       "kj7",
@@ -604,6 +605,31 @@
               "name": "MT6983_2.bin",
               "path": "files/MT6983_2.bin",
               "sha256": "b4b8bcb9c0ea4d28ae393acf64930497505bf40d5a62b1b5c6fa6c495f7c6f97"
+            },
+            "auth": {
+              "name": "tecno.auth",
+              "path": "files/tecno.auth",
+              "sha256": "29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a"
+            }
+          }
+        }
+      ]
+    },
+    "c8kn": {
+      "vendor": "Tecno",
+      "model": "Camon 20 Pro 5G",
+      "name": "Tecno Camon 20 Pro 5G",
+      "versions": [
+        {
+          "id": 1,
+          "default": true,
+          "name": "Limited DA",
+          "description": "Device connects successfully, but functionality DA is limited",
+          "files": {
+            "da": {
+              "name": "MT6893_0.bin",
+              "path": "files/MT6893_0.bin",
+              "sha256": "0bc34545b704b160e9998e0523c322a50246399f800e554283b0171be14d0ec7"
             },
             "auth": {
               "name": "tecno.auth",
