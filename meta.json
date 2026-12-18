@@ -21,6 +21,7 @@
       "pacmanpro"
     ],
     "OnePlus": [
+      "denniz",
       "qqcandy"
     ],
     "OPPO": [
@@ -433,6 +434,26 @@
               "name": "preloader_pacmanpro_beta.img",
               "path": "files/preloader_pacmanpro_beta.img",
               "sha256": "ac2a5850382d68ea93ad9e322083947438bb08a3f8bc9ae774fb374028282d17"
+            }
+          }
+        }
+      ]
+    },
+    "denniz": {
+      "vendor": "OnePlus",
+      "model": "Nord 2",
+      "name": "OnePlus Nord 2",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara Exploit",
+          "description": "Vulnerable to the Carbonara exploit",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6893_patched2.bin",
+              "path": "files/DA_BR_MT6893_patched2.bin",
+              "sha256": "7c1a0c40c3085e477f8a113814b3d62e333b9d6f441dded9a3f27c5f5efc0338"
             }
           }
         }
