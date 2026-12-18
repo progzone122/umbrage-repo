@@ -1,0 +1,12 @@
+vendor: Xiaomi
+model: "Redmi 13C / POCO C65"
+codename: gale
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: Redmi-13C-DA.bin
+    checksums:
+      da: df9057675f3557102da78012908a17829397102c5c653b9e81e622a2640848e4
