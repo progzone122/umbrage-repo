@@ -1,0 +1,14 @@
+vendor: OnePlus
+model: Ace Racing Edition
+codename: qqcandy
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit."
+    files:
+      da: Oplus8100bootrom.bin
+      auth: Oplus8100auth.auth
+    checksums:
+      da: 5c2f289c39f11193fb313a40048f75556c735eaaba4bdb002feae668cd24a6c9
+      auth: e88f3f8cfa1dc79e0765d809dc186414c2ffb502f224bc4e76f1a0dd5ec66397
