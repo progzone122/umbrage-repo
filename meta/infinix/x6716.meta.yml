@@ -1,0 +1,12 @@
+vendor: Infinix
+model: x6716
+codename: x6716
+versions:
+  - id: 0
+    default: true
+    name: "Engineering Method for Flashing"
+    description: "Full access. Works with Penumbra."
+    files:
+      da: MT6768_2.bin
+    checksums:
+      da: cd9feebfb727ca41ea2e4eaac35a0ac54833d688be250cf085b86957ba00e768
