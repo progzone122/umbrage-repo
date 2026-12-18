@@ -1,0 +1,12 @@
+vendor: OnePlus
+model: "Nord 2"
+codename: denniz
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit"
+    files:
+      da: DA_BR_MT6893_patched2.bin
+    checksums:
+      da: 7c1a0c40c3085e477f8a113814b3d62e333b9d6f441dded9a3f27c5f5efc0338
