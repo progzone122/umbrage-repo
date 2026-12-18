@@ -1,0 +1,12 @@
+vendor: Infinix
+model: Note 30 VIP
+codename: x6710
+versions:
+  - id: 0
+    default: true
+    name: "Full Access"
+    description: "Provides full access to flashing"
+    files:
+      da: MT6893_0.bin
+    checksums:
+      da: 0bc34545b704b160e9998e0523c322a50246399f800e554283b0171be14d0ec7
