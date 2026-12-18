@@ -40,6 +40,7 @@
     "Xiaomi": [
       "corot",
       "dandelion",
+      "gale",
       "lancelot",
       "merlin",
       "selene"
@@ -876,6 +877,26 @@
               "name": "preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin",
               "path": "files/preloader_k62v1_64_bsp--V12.0.15.0.QCDMIXM.bin",
               "sha256": "b85b6b20699be38b703bbf071832fb87d16150b1ad1261c29b5ce6fbc416a664"
+            }
+          }
+        }
+      ]
+    },
+    "gale": {
+      "vendor": "Xiaomi",
+      "model": "Redmi 13C / POCO C65",
+      "name": "Xiaomi Redmi 13C / POCO C65",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara Exploit",
+          "description": "Vulnerable to the Carbonara exploit",
+          "files": {
+            "da": {
+              "name": "Redmi-13C-DA.bin",
+              "path": "files/Redmi-13C-DA.bin",
+              "sha256": "df9057675f3557102da78012908a17829397102c5c653b9e81e622a2640848e4"
             }
           }
         }
