@@ -2,6 +2,7 @@
   "vendors": {
     "Infinix": [
       "x6710",
+      "x6716",
       "x678b",
       "x6833b"
     ],
@@ -67,6 +68,26 @@
               "name": "MT6893_0.bin",
               "path": "files/MT6893_0.bin",
               "sha256": "0bc34545b704b160e9998e0523c322a50246399f800e554283b0171be14d0ec7"
+            }
+          }
+        }
+      ]
+    },
+    "x6716": {
+      "vendor": "Infinix",
+      "model": "x6716",
+      "name": "Infinix x6716",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Engineering Method for Flashing",
+          "description": "Full access. Works with Penumbra.",
+          "files": {
+            "da": {
+              "name": "MT6768_2.bin",
+              "path": "files/MT6768_2.bin",
+              "sha256": "cd9feebfb727ca41ea2e4eaac35a0ac54833d688be250cf085b86957ba00e768"
             }
           }
         }
