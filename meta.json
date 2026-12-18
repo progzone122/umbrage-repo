@@ -1,6 +1,7 @@
 {
   "vendors": {
     "Infinix": [
+      "x6710",
       "x678b",
       "x6833b"
     ],
@@ -47,6 +48,26 @@
     ]
   },
   "devices": {
+    "x6710": {
+      "vendor": "Infinix",
+      "model": "Note 30 VIP",
+      "name": "Infinix Note 30 VIP",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Full Access",
+          "description": "Provides full access to flashing",
+          "files": {
+            "da": {
+              "name": "MT6893_0.bin",
+              "path": "files/MT6893_0.bin",
+              "sha256": "0bc34545b704b160e9998e0523c322a50246399f800e554283b0171be14d0ec7"
+            }
+          }
+        }
+      ]
+    },
     "x678b": {
       "vendor": "Infinix",
       "model": "Note 30 Pro",
