@@ -4,6 +4,7 @@
       "x6710",
       "x6716",
       "x678b",
+      "x6823c",
       "x6833b",
       "x6871"
     ],
@@ -166,6 +167,25 @@
               "name": "v5_auth",
               "path": "files/v5_auth",
               "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        }
+      ]
+    },
+    "x6823c": {
+      "vendor": "Infinix",
+      "model": "Smart 6 Plus (Helio G25)",
+      "name": "Infinix Smart 6 Plus (Helio G25)",
+      "versions": [
+        {
+          "id": 0,
+          "name": "Full Access",
+          "description": "Provides full access to flashing",
+          "files": {
+            "da": {
+              "name": "MT6765_2.bin",
+              "path": "files/MT6765_2.bin",
+              "sha256": "8855b0a951dc534f570f676ea2981fbf1adc9248c8e424d788ec45fb7dd55e75"
             }
           }
         }
