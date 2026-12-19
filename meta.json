@@ -666,7 +666,7 @@
       "versions": [
         {
           "id": 0,
-          "default": true,
+          "default": false,
           "name": "Carbonara exploit",
           "description": "Vulnerable to the Carbonara exploit.",
           "files": {
