@@ -1,0 +1,14 @@
+vendor: Tecno
+model: "Pova 7 Neo"
+codename: lj6
+versions:
+  - id: 0
+    default: true
+    name: "Full Access"
+    description: "Provides full access to flashing"
+    files:
+      da: DA_BR_MT6789H.bin
+      auth: tecno.auth
+    checksums:
+      da: 9abcb78c33ca1545a065c1e2bd9961e448d6e35aebf93768a1811283428b7c8f
+      auth: 29ecf8e115cf0984e8b363b9b7418b7d0d089cbfc44d4999f19ddded1a985f5a
