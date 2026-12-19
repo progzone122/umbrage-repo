@@ -1,0 +1,11 @@
+vendor: Infinix
+model: "Smart 6 Plus (Helio G25)"
+codename: x6823c
+versions:
+  - id: 0
+    name: "Full Access"
+    description: "Provides full access to flashing"
+    files:
+      da: MT6765_2.bin
+    checksums:
+      da: 8855b0a951dc534f570f676ea2981fbf1adc9248c8e424d788ec45fb7dd55e75
