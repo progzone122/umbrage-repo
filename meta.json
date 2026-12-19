@@ -1,6 +1,7 @@
 {
   "vendors": {
     "Infinix": [
+      "x6511g",
       "x6710",
       "x6716",
       "x678b",
@@ -58,6 +59,25 @@
     ]
   },
   "devices": {
+    "x6511g": {
+      "vendor": "Infinix",
+      "model": "Smart 6 Plus (Helio A22)",
+      "name": "Infinix Smart 6 Plus (Helio A22)",
+      "versions": [
+        {
+          "id": 0,
+          "name": "Full Access",
+          "description": "Provides full access to flashing",
+          "files": {
+            "da": {
+              "name": "MT6761_2.bin",
+              "path": "files/MT6761_2.bin",
+              "sha256": "a24bd24106517109d363a3fe7ae9c512bd979fc72f7d8aae603a8d5d94c4ea58"
+            }
+          }
+        }
+      ]
+    },
     "x6710": {
       "vendor": "Infinix",
       "model": "Note 30 VIP",
