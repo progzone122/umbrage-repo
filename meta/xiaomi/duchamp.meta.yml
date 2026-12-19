@@ -1,0 +1,13 @@
+vendor: Xiaomi
+model: POCO X6 Pro 5G / Redmi K70E
+codename: duchamp
+versions:
+  - id: 0
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit."
+    files:
+      da: MT6897.bin
+      auth: auth_sv5.auth
+    checksums:
+      da: 3c7a182edd4e32a6b9816f745c32c754bea6ce224d51902cc6d459f19b3e45ac
+      auth: a9554c80c2e756c5a6a444c8d276a887da8c85e4a34c0d89fbe75fab38dd03f4
