@@ -4,7 +4,8 @@
       "x6710",
       "x6716",
       "x678b",
-      "x6833b"
+      "x6833b",
+      "x6871"
     ],
     "Lenovo": [
       "lvp9"
@@ -219,6 +220,47 @@
               "name": "DA_BR_MT6789_transsion.bin",
               "path": "files/DA_BR_MT6789_transsion.bin",
               "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        }
+      ]
+    },
+    "x6871": {
+      "vendor": "Infinix",
+      "model": "GT 20 Pro",
+      "name": "Infinix GT 20 Pro",
+      "versions": [
+        {
+          "id": 0,
+          "name": "Bypass Old Security",
+          "description": "Vulnerable to the Carbonara exploit.",
+          "files": {
+            "da": {
+              "name": "MT6895_0.bin",
+              "path": "files/MT6895_0.bin",
+              "sha256": "88721ba6bd7af9bc7828cec98dcccea632baf9d6774e4926b42380a8bdf11eba"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        },
+        {
+          "id": 1,
+          "name": "Bypass New Security",
+          "description": "Vulnerable to the Carbonara exploit. ",
+          "files": {
+            "da": {
+              "name": "MT6895_2.bin",
+              "path": "files/MT6895_2.bin",
+              "sha256": "beed6510f3395e43b78d6c228d8a7b8e7b12961256cbf52645cade63ef0e9bd6"
             },
             "auth": {
               "name": "v5_auth",
