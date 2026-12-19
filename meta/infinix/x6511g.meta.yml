@@ -1,0 +1,11 @@
+vendor: Infinix
+model: "Smart 6 Plus (Helio A22)"
+codename: x6511g
+versions:
+  - id: 0
+    name: "Full Access"
+    description: "Provides full access to flashing"
+    files:
+      da: MT6761_2.bin
+    checksums:
+      da: a24bd24106517109d363a3fe7ae9c512bd979fc72f7d8aae603a8d5d94c4ea58
