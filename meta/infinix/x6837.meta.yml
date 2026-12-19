@@ -1,0 +1,12 @@
+vendor: Infinix
+model: Hot 40 Pro
+codename: x6837
+versions:
+  - id: 0
+    default: true
+    name: "HeapBait exploit"
+    description: "Vulnerable to the HeapBait exploit"
+    files:
+      da: DA_BR_MT6789_transsion.bin
+    checksums:
+      da: 9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927
