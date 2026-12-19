@@ -1,0 +1,13 @@
+vendor: Xiaomi
+model: "POCO M6 Pro 4G / Redmi Note 13 Pro 4G"
+codename: emerald
+versions:
+  - id: 0
+    name: "Carbonara Exploit"
+    description: "Vulnerable to the Carbonara exploit."
+    files:
+      da: MT6789.bin
+      auth: auth_sv5.auth
+    checksums:
+      da: df37fb80d2e647a7f7c85fd559244d23534bb55083c7c0b3aa31c8bf92f55c4b
+      auth: a9554c80c2e756c5a6a444c8d276a887da8c85e4a34c0d89fbe75fab38dd03f4
