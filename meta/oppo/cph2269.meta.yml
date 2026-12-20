@@ -1,0 +1,12 @@
+vendor: OPPO
+model: A16
+codename: cph2269
+versions:
+  - id: 0
+    default: true
+    name: "Carbonara exploit"
+    description: "Vulnerable to the Carbonara exploit."
+    files:
+      da: DA_BR_MT6765_20271.bin
+    checksums:
+      da: 962eb50abb955377215cbf35b469c90ab6bd423508f0c79d86765614e7113f48
