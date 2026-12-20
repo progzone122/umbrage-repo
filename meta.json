@@ -32,6 +32,7 @@
       "qqcandy"
     ],
     "OPPO": [
+      "cph2015 / cph2029 / cph2031",
       "cph2251",
       "padm00"
     ],
@@ -610,6 +611,26 @@
               "name": "Oplus8100auth.auth",
               "path": "files/Oplus8100auth.auth",
               "sha256": "e88f3f8cfa1dc79e0765d809dc186414c2ffb502f224bc4e76f1a0dd5ec66397"
+            }
+          }
+        }
+      ]
+    },
+    "cph2015 / cph2029 / cph2031": {
+      "vendor": "OPPO",
+      "model": "A31 (2020)",
+      "name": "OPPO A31 (2020)",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Linecode exploit",
+          "description": "Vulnerable to the Linecode exploit.",
+          "files": {
+            "da": {
+              "name": "MTK_DA_V5.bin",
+              "path": "files/MTK_DA_V5.bin",
+              "sha256": "aef234190ccb8145d2e3b8459741e9adb70f2caa8481aa216c1b25152afaca1f"
             }
           }
         }
