@@ -35,6 +35,7 @@
       "cph2015 / cph2029 / cph2031",
       "cph2185",
       "cph2251",
+      "cph2269",
       "padm00",
       "pcem00 / pcet00"
     ],
@@ -678,6 +679,26 @@
               "name": "oppo_mt6877_prldr.bin",
               "path": "files/oppo_mt6877_prldr.bin",
               "sha256": "e53bef7b73bd5608a9b0dfc69018b6ed7c56d7606baf5887d726ef5fe05565e0"
+            }
+          }
+        }
+      ]
+    },
+    "cph2269": {
+      "vendor": "OPPO",
+      "model": "A16",
+      "name": "OPPO A16",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Carbonara exploit",
+          "description": "Vulnerable to the Carbonara exploit.",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6765_20271.bin",
+              "path": "files/DA_BR_MT6765_20271.bin",
+              "sha256": "962eb50abb955377215cbf35b469c90ab6bd423508f0c79d86765614e7113f48"
             }
           }
         }
