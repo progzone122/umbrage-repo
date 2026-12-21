@@ -4,7 +4,7 @@ codename: emerald
 versions:
   - id: 0
     name: "Carbonara Exploit"
-    description: "Vulnerable to the Carbonara exploit."
+    description: "Vulnerable to the Carbonara exploit. Doesn't work with latest security patches."
     files:
       da: MT6789.bin
       auth: auth_sv5.auth
