@@ -1338,7 +1338,7 @@
         {
           "id": 0,
           "name": "Carbonara Exploit",
-          "description": "Vulnerable to the Carbonara exploit.",
+          "description": "Vulnerable to the Carbonara exploit. Doesn't work with latest security patches.",
           "files": {
             "da": {
               "name": "MT6789.bin",
