@@ -8,6 +8,7 @@
       "x6823c",
       "x6833b",
       "x6837",
+      "x6850",
       "x6871"
     ],
     "Lenovo": [
@@ -299,6 +300,49 @@
               "name": "DA_BR_MT6789_transsion.bin",
               "path": "files/DA_BR_MT6789_transsion.bin",
               "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
+            }
+          }
+        }
+      ]
+    },
+    "x6850": {
+      "vendor": "Infinix",
+      "model": "Note 40 Pro 4G",
+      "name": "Infinix Note 40 Pro 4G",
+      "versions": [
+        {
+          "id": 0,
+          "default": false,
+          "name": "Bypass Old Security",
+          "description": "Bypass SLA v1.0",
+          "files": {
+            "da": {
+              "name": "MT6789_2.bin",
+              "path": "files/MT6789_2.bin",
+              "sha256": "514c8bb225746d2ffd9c812323ea87c5adea7898a9764df074c0f891546d884a"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        },
+        {
+          "id": 1,
+          "default": false,
+          "name": "Bypass New Security",
+          "description": "Bypass SLA v3.0",
+          "files": {
+            "da": {
+              "name": "DA_BR_MT6789_transsion.bin",
+              "path": "files/DA_BR_MT6789_transsion.bin",
+              "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
+            },
+            "auth": {
+              "name": "v5_auth",
+              "path": "files/v5_auth",
+              "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
             }
           }
         }
