@@ -12,6 +12,9 @@
       "x6850b",
       "x6871"
     ],
+    "KENSHI": [
+      "pad_pro_e110"
+    ],
     "Lenovo": [
       "lvp9"
     ],
@@ -428,6 +431,26 @@
               "name": "v5_auth",
               "path": "files/v5_auth",
               "sha256": "77f94383be2698f2a17a3ec4b4d16a28afc0666e56df646e4f7cc9d396566a32"
+            }
+          }
+        }
+      ]
+    },
+    "pad_pro_e110": {
+      "vendor": "KENSHI",
+      "model": "Pad Pro E110",
+      "name": "KENSHI Pad Pro E110",
+      "versions": [
+        {
+          "id": 0,
+          "default": true,
+          "name": "Full Access",
+          "description": "Full access to firmware flashing and bootloader unlocking",
+          "files": {
+            "da": {
+              "name": "DAMT6789.bin",
+              "path": "files/DAMT6789.bin",
+              "sha256": "9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927"
             }
           }
         }
