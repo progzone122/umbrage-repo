@@ -1,0 +1,12 @@
+vendor: KENSHI
+model: Pad Pro E110
+codename: pad_pro_e110
+versions:
+  - id: 0
+    default: true
+    name: "Full Access"
+    description: "Full access to firmware flashing and bootloader unlocking"
+    files:
+      da: DAMT6789.bin
+    checksums:
+      da: 9092b7c0bd56b274584681ba9caa369b8a4e91691fba1f0eeac4057c67e30927
