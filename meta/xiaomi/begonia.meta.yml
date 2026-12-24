@@ -1,0 +1,16 @@
+vendor: Xiaomi
+model: Redmi Note 8 Pro
+codename: begonia
+
+versions:
+  - id: 0
+    name: "MT6785 DA + Auth + Preloader"
+    description: "Candidate DA/Auth/Preloader set for Redmi Note 8 Pro (MT6785)."
+    files:
+      da: MTK_AllInOne_DA_mt6765_mt6785.bin
+      auth: auth_sv5.auth
+      preloader: preloader_begonia.bin
+    checksums:
+      da: 95bd1fcd186e9e97c9de350f1d009db900124f5b5fa0a2e1b775632b453ee41b
+      auth: a9554c80c2e756c5a6a444c8d276a887da8c85e4a34c0d89fbe75fab38dd03f4
+      preloader: 56dac4e94056599e8cd56d633e04c5a904283d034dc07852c933b1c305e7d16a
